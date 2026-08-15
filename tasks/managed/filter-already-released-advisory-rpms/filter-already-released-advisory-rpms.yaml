@@ -164,7 +164,7 @@ spec:
         - name: sourceDataArtifact
           value: $(params.sourceDataArtifact)
     - name: filter
-      image: quay.io/konflux-ci/release-service-utils@sha256:4ca314d5e475894881a0260701dd8758732aaee4b130475b59aa57973313792e
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:ccf1d6c35631168917f46553a96ad17a89db6b6c2960aef62227f10c578cb0d5
       computeResources:
         limits:
           memory: 768Mi
